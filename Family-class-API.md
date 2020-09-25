@@ -6,7 +6,7 @@ id is the only variable that is required. If other variable does not exist, it w
 ***type of each element in children_list is Individual***<br>
 If children does not exist, it would return an empty list <br>
     
-all date value are passed in as str, and saved as tuple with formate (year, month, day) <br>
+***all date value are passed in as str, and saved as tuple with formate (year, month, day)***<br>
 
 all get and set would not display here.<br>
 
