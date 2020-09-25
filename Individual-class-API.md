@@ -6,6 +6,7 @@
 * _divorced: tuple
 * _children: list<Individual>
 
+# Function
 ## __init__(self, id: str, name: str = None, gender: str = None, birth_date: str = None, death_date: str = None, family = [], parent_family = None):
 
 This is the class for individual. <br>
