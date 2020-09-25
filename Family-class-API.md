@@ -1,4 +1,3 @@
-# Family class API
 ## __init__(self, id: str, husband = None, wife = None, married: str = None, divorced: str = None, children_list: list = []):
 
 This is the class for Family. <br>
