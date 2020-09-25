@@ -1,10 +1,10 @@
 # Variable
-* id
-* _husband: Individual
-* _wife: Individual
-* _marriedDate: tuple
-* _divorced: tuple
-* _children: list<Individual>
+* id: ***str***
+* _husband: ***Individual***
+* _wife: ***Individual***
+* _marriedDate: ***tuple***
+* _divorced: ***tuple***
+* _children: ***list<Individual>***
 
 # Function
 ## __init__(self, id: str, name: str = None, gender: str = None, birth_date: str = None, death_date: str = None, family = [], parent_family = None):
